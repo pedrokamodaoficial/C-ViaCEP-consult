@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsultaCep")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bebed6d0b92ab7d025ba7dccdb94de21c1c6119")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsultaCep")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsultaCep")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

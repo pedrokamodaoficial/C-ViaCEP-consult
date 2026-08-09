@@ -12,3 +12,6 @@ C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\refi
 C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\ConsultaCep.pdb
 C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\ConsultaCep.genruntimeconfig.cache
 C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\ref\ConsultaCep.dll
+C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\ConsultaCep.csproj.AssemblyReference.cache
+C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\kamodares\Documents\Programação\C#\ConsultaCep\obj\Debug\net10.0\Consulta.A95A85F1.Up2Date
